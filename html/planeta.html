@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planeta de Origen</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .planet-layout {
+            background-color: var(--bg-card);
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+            align-items: center;
+        }
+        .planet-img-container {
+            flex: 1;
+        }
+        .planet-img-container img {
+            width: 100%;
+            border-radius: 12px;
+            object-fit: cover;
+            max-height: 250px;
+        }
+        .planet-info {
+            flex: 2;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dragon Ball API</h1>
+        <nav>
+            <a href="../index.html">Personajes</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div id="planet-detail-target"></div>
+
+        <section style="margin-top: 50px;">
+            <h2 style="margin-bottom: 20px; font-size: 1.8rem;">Personajes del planeta</h2>
+            <div class="grid-characters" id="residents-container"></div>
+        </section>
+    </main>
+
+    <script src="../js/planeta.js"></script>
+</body>
+</html>

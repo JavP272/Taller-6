@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Z</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Dragon Ball API</h1>
+        <nav>
+            <a href="index.html">Personajes</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section style="text-align: center; margin: 40px 0;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 10px;">Explorador Dragon Ball</h2>
+            <p style="color: var(--text-muted);">Consulta personajes, detalles, planeta de origen y transformaciones.</p>
+        </section>
+
+        <section style="display: flex; gap: 20px; margin-bottom: 30px;">
+            <input type="text" id="search-input" placeholder="Buscar personaje..." style="flex: 1; padding: 12px; background-color: var(--input-bg); border: 1px solid #334155; border-radius: 8px; color: white;">
+            <select id="race-select" style="width: 300px; padding: 12px; background-color: var(--input-bg); border: 1px solid #334155; border-radius: 8px; color: white;">
+                <option value="Todos">Todas las razas</option>
+                <option value="Saiyan">Saiyan</option>
+                <option value="Namekian">Namekian</option>
+                <option value="Human">Human</option>
+                <option value="Frieza Race">Frieza Race</option>
+                <option value="Android">Android</option>
+            </select>
+        </section>
+
+        <div class="grid-characters" id="characters-container"></div>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

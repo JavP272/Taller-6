@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Personaje</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .detail-layout {
+            background-color: var(--bg-card);
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .detail-img-container {
+            flex: 1;
+            background-color: #2e3b4e;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .detail-img-container img {
+            max-height: 400px;
+            object-fit: contain;
+        }
+        .detail-info {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .ki-badges {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .badge {
+            background-color: #1e293b;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+        }
+        .badge span { color: var(--text-muted); display: block; font-size: 0.75rem;}
+        .badge strong { color: var(--accent-yellow); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dragon Ball API</h1>
+        <nav>
+            <a href="../index.html">Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div id="character-detail-target"></div>
+
+        <section style="margin-top: 50px;">
+            <h2 style="margin-bottom: 20px; font-size: 1.8rem;">Transformaciones</h2>
+            <div class="grid-characters" id="transformations-container"></div>
+        </section>
+    </main>
+
+    <script src="../js/detalle.js"></script>
+</body>
+</html>
